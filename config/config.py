@@ -6,14 +6,14 @@ load_dotenv()
 
 class Config:
     """基础配置类"""
-    SECRET_KEY = os.environ.get('SECRET_KEY') or '695ad5462c7f93db53eeafc2453c675ac56f82a15711ed18597d3c50c424a69e'
+    SECRET_KEY = os.environ.get('SECRET_KEY') or '6'
     
     # 数据库配置
-    DB_HOST = os.environ.get('DB_HOST') or '10.0.10.63'
-    DB_PORT = os.environ.get('DB_PORT') or '3306'
+    DB_HOST = os.environ.get('DB_HOST') or ''
+    DB_PORT = os.environ.get('DB_PORT') or ''
     DB_NAME = os.environ.get('DB_NAME') or 'Insurance_info_extraction'
-    DB_USER = os.environ.get('DB_USER') or 'codergfy'
-    DB_PASSWORD = os.environ.get('DB_PASSWORD') or 'Gfy0207+'
+    DB_USER = os.environ.get('DB_USER') or ''
+    DB_PASSWORD = os.environ.get('DB_PASSWORD') or ''
     
     # 构建数据库连接字符串
     SQLALCHEMY_DATABASE_URI = (
@@ -35,8 +35,8 @@ class Config:
     
     # URL前缀
     # URL_PREFIX = os.environ.get('URL_PREFIX') or 'http://10.0.10.63:5000'
-    URL_PREFIX = os.environ.get('URL_PREFIX') or 'http://10.1.112.166:5000'
-    DIFY_URL_PREFIX = os.environ.get('DIFY_URL_PREFIX') or 'http://10.0.10.61/v1'
+    URL_PREFIX = os.environ.get('URL_PREFIX') or ''
+    DIFY_URL_PREFIX = os.environ.get('DIFY_URL_PREFIX') or ''
 
     # 安全地解析MAX_CONTENT_LENGTH
     try:
